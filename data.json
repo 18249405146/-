@@ -1,0 +1,308 @@
+{
+  "users": [
+    {
+      "id": 18,
+      "role_id": "admin",
+      "role_name": "超级管理员",
+      "password": "$2a$10$BYP/Uy4zF8XUHi9ZZoaJf.fHlnejFPzjmiZteDzaxDYpJWSk12ghW",
+      "main_city": "0,0",
+      "role_type": 2,
+      "status": 1,
+      "create_time": "2026-08-25T05:33:11.118Z"
+    },
+    {
+      "id": 19,
+      "role_id": "warrior001",
+      "role_name": "张飞",
+      "password": "$2a$10$5msxTIe1H//Ar6lhLAy/C.a2hC/sNV4A82Sft1WPaeAwA57wwYdWe",
+      "main_city": "123,456",
+      "role_type": 0,
+      "status": 1,
+      "create_time": "2026-08-25T05:33:11.181Z"
+    },
+    {
+      "id": 20,
+      "role_id": "warrior002",
+      "role_name": "关羽",
+      "password": "$2a$10$5msxTIe1H//Ar6lhLAy/C.a2hC/sNV4A82Sft1WPaeAwA57wwYdWe",
+      "main_city": "234,567",
+      "role_type": 0,
+      "status": 1,
+      "create_time": "2026-08-25T05:33:11.181Z"
+    },
+    {
+      "id": 21,
+      "role_id": "warrior003",
+      "role_name": "赵云",
+      "password": "$2a$10$5msxTIe1H//Ar6lhLAy/C.a2hC/sNV4A82Sft1WPaeAwA57wwYdWe",
+      "main_city": "345,678",
+      "role_type": 0,
+      "status": 1,
+      "create_time": "2026-08-25T05:33:11.181Z"
+    },
+    {
+      "id": 22,
+      "role_id": "warrior004",
+      "role_name": "诸葛亮",
+      "password": "$2a$10$5msxTIe1H//Ar6lhLAy/C.a2hC/sNV4A82Sft1WPaeAwA57wwYdWe",
+      "main_city": "456,789",
+      "role_type": 1,
+      "status": 1,
+      "create_time": "2026-08-25T05:33:11.181Z"
+    },
+    {
+      "id": 23,
+      "role_id": "warrior005",
+      "role_name": "刘备",
+      "password": "$2a$10$5msxTIe1H//Ar6lhLAy/C.a2hC/sNV4A82Sft1WPaeAwA57wwYdWe",
+      "main_city": "567,890",
+      "role_type": 0,
+      "status": 1,
+      "create_time": "2026-08-25T05:33:11.181Z"
+    }
+  ],
+  "funding_records": [
+    {
+      "id": 24,
+      "role_id": "warrior001",
+      "amount": 5000,
+      "funding_time": "2026-08-25T05:33:11.181Z",
+      "operator_id": "admin",
+      "remark": "军费资助",
+      "create_time": "2026-08-25T05:33:11.181Z"
+    },
+    {
+      "id": 25,
+      "role_id": "warrior002",
+      "amount": 8000,
+      "funding_time": "2026-08-25T05:33:11.181Z",
+      "operator_id": "admin",
+      "remark": "赛季资助",
+      "create_time": "2026-08-25T05:33:11.181Z"
+    },
+    {
+      "id": 26,
+      "role_id": "warrior003",
+      "amount": 3000,
+      "funding_time": "2026-08-25T05:33:11.181Z",
+      "operator_id": "admin",
+      "remark": "日常资助",
+      "create_time": "2026-08-25T05:33:11.181Z"
+    },
+    {
+      "id": 27,
+      "role_id": "warrior005",
+      "amount": 10000,
+      "funding_time": "2026-08-25T05:33:11.181Z",
+      "operator_id": "admin",
+      "remark": "大额资助",
+      "create_time": "2026-08-25T05:33:11.181Z"
+    },
+    {
+      "id": 28,
+      "role_id": "warrior001",
+      "amount": 2000,
+      "funding_time": "2026-08-25T05:33:11.181Z",
+      "operator_id": "admin",
+      "remark": "追加资助",
+      "create_time": "2026-08-25T05:33:11.181Z"
+    }
+  ],
+  "reward_records": [
+    {
+      "id": 29,
+      "role_id": "warrior001",
+      "amount": 1000,
+      "reason": "战功奖励",
+      "reward_time": "2026-08-25T05:33:11.181Z",
+      "operator_id": "admin",
+      "status": 1,
+      "remark": "",
+      "create_time": "2026-08-25T05:33:11.181Z"
+    },
+    {
+      "id": 30,
+      "role_id": "warrior003",
+      "amount": 500,
+      "reason": "守城奖励",
+      "reward_time": "2026-08-25T05:33:11.181Z",
+      "operator_id": "admin",
+      "status": 1,
+      "remark": "",
+      "create_time": "2026-08-25T05:33:11.181Z"
+    },
+    {
+      "id": 31,
+      "role_id": "warrior002",
+      "amount": 2000,
+      "reason": "攻城首功",
+      "reward_time": "2026-08-25T05:33:11.181Z",
+      "operator_id": "admin",
+      "status": 1,
+      "remark": "",
+      "create_time": "2026-08-25T05:33:11.181Z"
+    }
+  ],
+  "permissions": [
+    {
+      "id": 2,
+      "perm_key": "user:view",
+      "perm_name": "查看成员列表",
+      "perm_group": "人员管理"
+    },
+    {
+      "id": 3,
+      "perm_key": "user:add",
+      "perm_name": "新增成员",
+      "perm_group": "人员管理"
+    },
+    {
+      "id": 4,
+      "perm_key": "user:edit",
+      "perm_name": "编辑成员信息",
+      "perm_group": "人员管理"
+    },
+    {
+      "id": 5,
+      "perm_key": "user:resetpwd",
+      "perm_name": "重置成员密码",
+      "perm_group": "人员管理"
+    },
+    {
+      "id": 6,
+      "perm_key": "user:delete",
+      "perm_name": "删除成员账号",
+      "perm_group": "人员管理"
+    },
+    {
+      "id": 7,
+      "perm_key": "funding:view",
+      "perm_name": "查看资助记录",
+      "perm_group": "资助管理"
+    },
+    {
+      "id": 8,
+      "perm_key": "funding:add",
+      "perm_name": "录入资助",
+      "perm_group": "资助管理"
+    },
+    {
+      "id": 9,
+      "perm_key": "funding:edit",
+      "perm_name": "修改资助记录",
+      "perm_group": "资助管理"
+    },
+    {
+      "id": 10,
+      "perm_key": "funding:delete",
+      "perm_name": "删除资助记录",
+      "perm_group": "资助管理"
+    },
+    {
+      "id": 11,
+      "perm_key": "reward:view",
+      "perm_name": "查看奖励记录",
+      "perm_group": "奖励管理"
+    },
+    {
+      "id": 12,
+      "perm_key": "reward:add",
+      "perm_name": "发放奖励",
+      "perm_group": "奖励管理"
+    },
+    {
+      "id": 13,
+      "perm_key": "reward:edit",
+      "perm_name": "修改奖励记录",
+      "perm_group": "奖励管理"
+    },
+    {
+      "id": 14,
+      "perm_key": "reward:delete",
+      "perm_name": "撤销奖励",
+      "perm_group": "奖励管理"
+    },
+    {
+      "id": 15,
+      "perm_key": "stats:view",
+      "perm_name": "查看军费大盘",
+      "perm_group": "数据统计"
+    },
+    {
+      "id": 16,
+      "perm_key": "stats:export",
+      "perm_name": "导出数据报表",
+      "perm_group": "数据统计"
+    },
+    {
+      "id": 17,
+      "perm_key": "log:view",
+      "perm_name": "查看操作日志",
+      "perm_group": "操作日志"
+    }
+  ],
+  "admin_permissions": [
+    {
+      "id": 32,
+      "role_id": "warrior004",
+      "perm_key": "user:view"
+    },
+    {
+      "id": 33,
+      "role_id": "warrior004",
+      "perm_key": "funding:view"
+    },
+    {
+      "id": 34,
+      "role_id": "warrior004",
+      "perm_key": "funding:add"
+    },
+    {
+      "id": 35,
+      "role_id": "warrior004",
+      "perm_key": "reward:view"
+    },
+    {
+      "id": 36,
+      "role_id": "warrior004",
+      "perm_key": "reward:add"
+    },
+    {
+      "id": 37,
+      "role_id": "warrior004",
+      "perm_key": "stats:view"
+    }
+  ],
+  "operation_logs": [
+    {
+      "id": 38,
+      "operator_id": "admin",
+      "operator_name": "超级管理员",
+      "action": "登录",
+      "detail": "超级管理员 登录系统",
+      "ip": "::1",
+      "create_time": "2026-08-25T05:33:27.195Z"
+    },
+    {
+      "id": 39,
+      "operator_id": "admin",
+      "operator_name": "超级管理员",
+      "action": "登录",
+      "detail": "超级管理员 登录系统",
+      "ip": "::1",
+      "create_time": "2026-08-25T05:47:05.481Z"
+    },
+    {
+      "id": 40,
+      "operator_id": "admin",
+      "operator_name": "超级管理员",
+      "action": "修改密码",
+      "detail": "修改个人登录密码",
+      "ip": "::1",
+      "create_time": "2026-08-25T05:47:37.061Z"
+    }
+  ],
+  "counters": {
+    "id": 40
+  }
+}
